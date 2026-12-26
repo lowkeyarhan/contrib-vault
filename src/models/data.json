@@ -10,57 +10,57 @@
     {
       "title": "Basslines",
       "role": "EDM producer",
-      "text": "Where it all started back in 2015. Producing and remixing electronic music taught me structure, layering and timing long before I wrote code."
+      "text": "Started making EDM back in 2015. Producing and remixing taught me layering, timing and obsessing over tiny details. Turns out, that stuff applies to code too."
     },
     {
       "title": "Frames",
-      "role": "Video editor, 8 years and counting",
-      "text": "Professional video editing, cinematography and post-production, still going. Pacing, restraint and an eye for detail, which prolly explains why my UIs look good."
+      "role": "Video editor · 8+ years",
+      "text": "8 years of editing, filming and post-production. Basically, I've spent a lot of time making things look and feel right. Probably explains my UI obsession."
     },
     {
       "title": "Kernels",
       "role": "Open-source Android kernels",
-      "text": "QA and maintaining open-source MT6785 Android kernel tree for LineageOS. Close to the metal: flashing, testing, debugging, monitoring, overclocking and breaking things on purpose."
+      "text": "Worked on QA and maintenance of the MT6785 Android kernel tree for LineageOS. Flash, test, debug, repeat. Sometimes break things just to see what happens."
     },
     {
       "title": "Backends",
       "role": "Backend-first engineer",
-      "text": "Distributed systems and products built to scale and optimized for latency, reliability and performance. Backend by instinct, frontend when needed, designer when no one's looking."
+      "text": "I like building the stuff behind the scenes: APIs, databases and distributed systems that don't fall apart under load. Backend is home, frontend happens, design is the side quest."
     },
     {
       "title": "Now",
       "role": "Agentic harness engineering",
-      "text": "Building agents that can adapt and evolve and do whatever the fuck I want it to do. Also a full-time student, movie maniac, part-time gamer (yes, on a Mac)."
+      "text": "Currently deep into agentic systems and harness engineering. Building agents that use tools, adapt, handle failures and actually get shit done. Also a CS student, movie nerd and Mac gamer."
     }
   ],
   "skills": [
     {
       "label": "Languages",
-      "items": "Java · Js/Ts · Python · SQL · Bash · C · MQL5"
+      "items": "Java · JavaScript · TypeScript · Python · SQL · Bash · C · MQL5"
     },
     {
       "label": "Backend",
-      "items": "Spring Boot · NestJS · Express · REST APIs · gRPC · Microservices"
+      "items": "Spring Boot · NestJS · Express.js · REST APIs · gRPC · Microservices"
     },
     {
       "label": "AI & agents",
-      "items": "Agent orchestration · LangGraph · LangChain · MCP · RAG · Harness engineering · Agent loops · MinHash & LSH · KV cache · LM cache· Embedding & Reranking · Vector DBs · Prompt engineering"
+      "items": "Agent orchestration · LangGraph · LangChain · MCP · RAG · Harness engineering · Agent loops · Tool calling · Embeddings & Reranking · Prompt engineering · AI safety"
     },
     {
       "label": "Databases",
-      "items": "PostgreSQL · MySQL · MongoDB · Redis · Apache Cassandra · ElectricSQL"
+      "items": "PostgreSQL · MySQL · MongoDB · Redis  · ElectricSQL · Vector Databases"
     },
     {
       "label": "Frontend",
-      "items": "React · Next.js · Tailwind CSS · React Native · Electron"
+      "items": "React · Next.js · React Native · Electron"
     },
     {
       "label": "DevOps & Infra",
-      "items": "Apache Kafka · Apache JMeter · Docker · Kubernetes · GitHub Actions · Grafana · Prometheus · Loki · Nginx · Vercel"
+      "items": "Apache Kafka · Apache JMeter · Docker · Kubernetes · GitHub Actions · Grafana · Prometheus · Loki · Vercel"
     },
     {
       "label": "Concepts & systems",
-      "items": "Distributed systems · System design · Concurrency · Operating systems · Low-level design · Android OS · Computer hardware"
+      "items": "Distributed systems · System design · Concurrency · Operating systems · Low-level design · Android OS · Computer architecture"
     }
   ],
   "socials": [
@@ -69,7 +69,11 @@
       "domain": "linkedin.com/in/",
       "handle": "imnotarhannnnn"
     },
-    { "platform": "x", "domain": "x.com/", "handle": "lowkeyarhann" },
+    {
+      "platform": "x",
+      "domain": "x.com/",
+      "handle": "lowkeyarhann"
+    },
     {
       "platform": "instagram",
       "domain": "instagram.com/",
