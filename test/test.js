@@ -1,6 +1,7 @@
 import assert from "node:assert/strict";
-import { RESTRICTED, toRows } from "./lib.js";
-import { graph, streaks } from "./svg.js";
+import { RESTRICTED, toRows } from "../src/models/contributions.js";
+import { streaks } from "../src/models/stats.js";
+import { graph } from "../src/views/graph.js";
 
 process.env.TIMEZONE = "Asia/Kolkata";
 

@@ -3,9 +3,9 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "dev": "node --env-file=.env dev.js",
+    "dev": "node --env-file=.env scripts/dev.js",
     "seed": "node --env-file=.env scripts/seed.js",
-    "test": "node test.js",
+    "test": "node test/test.js",
     "readme": "node --env-file-if-exists=.env scripts/readme.js"
   }
 }

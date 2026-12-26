@@ -1,5 +1,5 @@
 import { readFileSync, writeFileSync } from "node:fs";
-import { SLOTS } from "../svg.js";
+import { SLOTS } from "../src/views/social.js";
 
 const url = (process.env.PUBLIC_URL || "http://localhost:3000").replace(
   /\/$/,
@@ -11,6 +11,9 @@ let md = readFileSync(
   "utf8",
 ).replaceAll("{{URL}}", url);
 for (const s of SLOTS)
-  md = md.replaceAll(`{{w:${s.p}}}`, `${((s.w / total) * 100).toFixed(3)}%`);
+  md = md.replaceAll(
+    `{{w:${s.platform}}}`,
+    `${((s.w / total) * 100).toFixed(3)}%`,
+  );
 writeFileSync(new URL("../PROFILE.md", import.meta.url), md);
 console.log(`PROFILE.md written for ${url}`);
