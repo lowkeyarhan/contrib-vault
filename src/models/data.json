@@ -1,0 +1,91 @@
+{
+  "hero": {
+    "handle": "@lowkeyarhan",
+    "location": "Bengaluru, India",
+    "name": "Arhan Das",
+    "tagline": "Building things that ship.",
+    "taglineAccent": "And survive."
+  },
+  "story": [
+    {
+      "title": "Basslines",
+      "role": "EDM producer",
+      "text": "Where it all started back in 2015. Producing and remixing electronic music taught me structure, layering and timing long before I wrote code."
+    },
+    {
+      "title": "Frames",
+      "role": "Video editor, 8 years and counting",
+      "text": "Professional video editing, cinematography and post-production, still going. Pacing, restraint and an eye for detail, which prolly explains why my UIs look good."
+    },
+    {
+      "title": "Kernels",
+      "role": "Open-source Android kernels",
+      "text": "QA and maintaining open-source MT6785 Android kernel tree for LineageOS. Close to the metal: flashing, testing, debugging, monitoring, overclocking and breaking things on purpose."
+    },
+    {
+      "title": "Backends",
+      "role": "Backend-first engineer",
+      "text": "Distributed systems and products built to scale and optimized for latency, reliability and performance. Backend by instinct, frontend when needed, designer when no one's looking."
+    },
+    {
+      "title": "Now",
+      "role": "Agentic harness engineering",
+      "text": "Building agents that can adapt and evolve and do whatever the fuck I want it to do. Also a full-time student, movie maniac, part-time gamer (yes, on a Mac)."
+    }
+  ],
+  "skills": [
+    {
+      "label": "Languages",
+      "items": "Java · Js/Ts · Python · SQL · Bash · C · MQL5"
+    },
+    {
+      "label": "Backend",
+      "items": "Spring Boot · NestJS · Express · REST APIs · gRPC · Microservices"
+    },
+    {
+      "label": "AI & agents",
+      "items": "Agent orchestration · LangGraph · LangChain · MCP · RAG · Harness engineering · Agent loops · MinHash & LSH · KV cache · LM cache· Embedding & Reranking · Vector DBs · Prompt engineering"
+    },
+    {
+      "label": "Databases",
+      "items": "PostgreSQL · MySQL · MongoDB · Redis · Apache Cassandra · ElectricSQL"
+    },
+    {
+      "label": "Frontend",
+      "items": "React · Next.js · Tailwind CSS · React Native · Electron"
+    },
+    {
+      "label": "DevOps & Infra",
+      "items": "Apache Kafka · Apache JMeter · Docker · Kubernetes · GitHub Actions · Grafana · Prometheus · Loki · Nginx · Vercel"
+    },
+    {
+      "label": "Concepts & systems",
+      "items": "Distributed systems · System design · Concurrency · Operating systems · Low-level design · Android OS · Computer hardware"
+    }
+  ],
+  "socials": [
+    {
+      "platform": "linkedin",
+      "domain": "linkedin.com/in/",
+      "handle": "imnotarhannnnn"
+    },
+    { "platform": "x", "domain": "x.com/", "handle": "lowkeyarhann" },
+    {
+      "platform": "instagram",
+      "domain": "instagram.com/",
+      "handle": "lowkeyarhan"
+    },
+    {
+      "platform": "leetcode",
+      "domain": "leetcode.com/u/",
+      "handle": "lowkeyarhan"
+    }
+  ],
+  "windows": {
+    "activityDays": 32,
+    "graphDays": 372,
+    "heroDays": 372,
+    "streakSince": "2000-01-01",
+    "syncDays": 7
+  }
+}
