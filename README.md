@@ -5,15 +5,15 @@ a profile header — rendered as SVG, no build step, no runtime dependencies.
 
 ## Endpoints
 
-| Route           | Card                                                        |
-| --------------- | ----------------------------------------------------------- |
-| `/api/hero`     | Name, handle, location and a 12-month contribution sparkline |
-| `/api/story`    | Career timeline, EDM producer through to harness engineering |
-| `/api/skills`   | Technical skills, two-column                                |
+| Route           | Card                                                                          |
+| --------------- | ----------------------------------------------------------------------------- |
+| `/api/hero`     | Name, handle, location and a 12-month contribution sparkline                  |
+| `/api/story`    | Career timeline, EDM producer through to harness engineering                  |
+| `/api/skills`   | Technical skills, two-column                                                  |
 | `/api/social`   | Social handle badge, one per platform (`?p=linkedin\|x\|instagram\|leetcode`) |
-| `/api/graph`    | 365-day contribution grid and best day                       |
-| `/api/streak`   | Current streak progress, longest streak, all-time total      |
-| `/api/activity` | 31-day activity curve with peak and daily average            |
+| `/api/graph`    | 365-day contribution grid and best day                                        |
+| `/api/streak`   | Current streak progress, longest streak, all-time total                       |
+| `/api/activity` | 31-day activity curve with peak and daily average                             |
 
 Every card returns `image/svg+xml` behind a CDN cache, so they drop straight
 into any README:
@@ -37,11 +37,11 @@ anything without `Authorization: Bearer $CRON_SECRET`.
 ## How it works
 
 ```
-GitHub GraphQL ──► lib.js ──► Supabase ──► svg.js ──► SVG
- (contributionsCollection)  (contributions)  (renderers)
+GitHub GraphQL ──► src/models/ ──► Supabase ──► src/views/ ──► SVG
+ (contributionsCollection)  (contributions)    (renderers)
 ```
 
-1. `lib.js` pages the GraphQL API in 7-day windows and normalises commits,
+1. `src/models/contributions.js` pages the GraphQL API in 7-day windows and normalises commits,
    issues, pull requests, reviews and plain repository contributions into rows
    of `{ date, repo, private, count }`.
 2. Private repositories are anonymised as `(restricted)`. Any gap between
@@ -52,6 +52,31 @@ GitHub GraphQL ──► lib.js ──► Supabase ──► svg.js ──► SV
    database — a cold cache still self-heals and a slow sync never blocks the
    response.
 5. A Vercel cron hits `/api/sync` at midnight to keep things fresh.
+
+## Structure
+
+MVC, no build step. `api/*.js` are one-line Vercel entrypoints only —
+all logic lives under `src/`:
+
+```
+api/          controllers, grouped by responsibility (3 files):
+              contributions.js — hero/graph/streak/activity (from DB rows)
+              profile.js — story/skills/languages/social (profile data)
+              sync.js — nightly cron backfill
+              vercel.json rewrites keep the old /api/<card> URLs working
+src/
+  models/     data.json — all editable data: hero, story, skills, socials, windows
+              github.js (GraphQL client) · database.js (Supabase REST)
+              contributions.js (toRows/sync/fresh) · languages.js
+              dates.js · stats.js (totals/streaks)
+  views/      theme.js (card/svgResponse) · <card>.js (one renderer per card)
+              assets/ (generated fonts.js, icons.js)
+scripts/      dev.js serves the api routes registry locally · seed/readme/icons · test/test.js
+```
+
+Edit `src/models/data.json` to change name, story, skills or socials — no
+code changes needed. To add a card: add `src/views/<card>.js`, one entry in
+the matching `api/` file's `cards`/`routes`, and one rewrite in `vercel.json`.
 
 ## Setup
 
@@ -88,5 +113,5 @@ the nightly cron, so there is nothing else to configure.
 
 ## License
 
-Code is MIT. `fonts.js` vendors Geist and Geist Mono under the SIL Open Font
-License 1.1 — see [FONTS-LICENSE.txt](FONTS-LICENSE.txt).
+Code is MIT. `src/views/assets/fonts.js` vendors Geist and Geist Mono under the SIL Open Font
+License 1.1 — see [FONTS-LICENSE.txt](src/views/assets/FONTS-LICENSE.txt).

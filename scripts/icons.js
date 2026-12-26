@@ -44,7 +44,7 @@ for (const [name, path] of Object.entries(MAP)) {
   icons[name] = { viewBox, body };
 }
 writeFileSync(
-  new URL("../icons.js", import.meta.url),
+  new URL("../src/views/assets/icons.js", import.meta.url),
   `export const ICONS = ${JSON.stringify(icons)};\n`,
 );
-console.log(`icons.js: ${Object.keys(icons).length} icons`);
+console.log(`src/views/assets/icons.js: ${Object.keys(icons).length} icons`);
