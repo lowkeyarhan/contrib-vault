@@ -1,3 +1,22 @@
 {
+  "rewrites": [
+    { "source": "/api/hero", "destination": "/api/contributions?card=hero" },
+    { "source": "/api/graph", "destination": "/api/contributions?card=graph" },
+    {
+      "source": "/api/streak",
+      "destination": "/api/contributions?card=streak"
+    },
+    {
+      "source": "/api/activity",
+      "destination": "/api/contributions?card=activity"
+    },
+    { "source": "/api/story", "destination": "/api/profile?card=story" },
+    { "source": "/api/skills", "destination": "/api/profile?card=skills" },
+    {
+      "source": "/api/languages",
+      "destination": "/api/profile?card=languages"
+    },
+    { "source": "/api/social", "destination": "/api/profile?card=social" }
+  ],
   "crons": [{ "path": "/api/sync", "schedule": "0 0 * * *" }]
 }
